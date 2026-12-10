@@ -47,6 +47,8 @@ updates:
     commit-message:
       prefix: ":dependabot: terraform"
       include: "scope"
+    ignore:
+      - dependency-name: "hashicorp/*"
   - package-ecosystem: "uv"
     directory: "/"
     schedule:
