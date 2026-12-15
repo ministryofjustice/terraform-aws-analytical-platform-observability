@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 5
 requires-python = ">=3.13"
 
 [[package]]
@@ -162,15 +162,15 @@ wheels = [
 
 [[package]]
 name = "python-hcl2"
-version = "7.3.1"
+version = "8.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "lark" },
     { name = "regex" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/50/8e/f82ed407a10c2dd4228ff0fceec8a16dd6a9191a2ed119233c04dccf2ca4/python_hcl2-7.3.1.tar.gz", hash = "sha256:f8f55583703daf7bbcb595a33c68de891064d565974ea39998b81d15a4c4657b", size = 35352, upload-time = "2025-07-24T12:33:49.883Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b0/c1/f1da88976116f93865429c07758febb8a0e9c66830c3107f5ba6f029253d/python_hcl2-8.2.0.tar.gz", hash = "sha256:88b615c2cea920090e4a8d869d8aa7ccb3658a9bd48e75a4b76fa6685e2ce657", size = 120530, upload-time = "2026-11-09T14:51:21.463Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/99/56/8f6418645fee59dd7a85a6e155d13ebf07608edc98965b211b0ed86ef35a/python_hcl2-7.3.1-py3-none-any.whl", hash = "sha256:6bf6036d3dffac04e05e6aa58ff6e9a3710bba2171325584dfd7b3f8c99c6d4d", size = 22426, upload-time = "2025-07-24T12:33:49.015Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/65/bf71aaef9b8fe677e8a9d8f96f67b4f6989fe59eeeef177288de70513f8a/python_hcl2-8.2.0-py3-none-any.whl", hash = "sha256:00a213df1b33e4d69b607b2f0a6a0a21f2c0df2d69ad6a2cb3d5af468f17a087", size = 102916, upload-time = "2026-11-09T14:51:20.377Z" },
 ]
 
 [[package]]
@@ -265,21 +265,21 @@ dev = [
 dev = [
     { name = "awscli-local", specifier = "==0.22.2" },
     { name = "pre-commit", specifier = "==4.3.0" },
-    { name = "terraform-local", specifier = "==0.24.1" },
+    { name = "terraform-local", specifier = "==0.27.0" },
 ]
 
 [[package]]
 name = "terraform-local"
-version = "0.24.1"
+version = "0.27.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "localstack-client" },
     { name = "packaging" },
     { name = "python-hcl2" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/06/8a/61237cd8b95d41f2e997fee78f1a05fd3f5e65845cfe7aae9362a9d28022/terraform_local-0.24.1.tar.gz", hash = "sha256:2cfaeb283a1753083f3f59be1a2e08d225286913633694d695b04bba9913ae91", size = 23104, upload-time = "2025-07-24T07:10:21.927Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/64/3b861b38e6b3a88f8ed176390bbb804cd790a48dde86cd8468112e48f713/terraform_local-0.27.0.tar.gz", hash = "sha256:0f6786aa1205ed07a23427b96b89cb9bac73859a495528d7ff0327400569bf4e", size = 26020, upload-time = "2026-10-21T14:03:04.756Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c4/e2/4a636ca3a9ec619de9c4fd1bb52564fe886a29fe7ccb1b92011589a70737/terraform_local-0.24.1-py3-none-any.whl", hash = "sha256:159115b60851fd491d4e5037017078ad5e8d87d0f514a00c98d838ad8dab12a6", size = 16454, upload-time = "2025-07-24T07:20:25.847Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/3e/850e4eade4b24241a96af9475c05470ab252bdc158d52678a5dc6edac18c/terraform_local-0.27.0-py3-none-any.whl", hash = "sha256:9440f551f1590ec788a66d15742f68f68df8b9a332496133bc7c183d7ff41a31", size = 17891, upload-time = "2026-10-21T14:03:03.565Z" },
 ]
 
 [[package]]
